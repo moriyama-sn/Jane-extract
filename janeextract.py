@@ -5,7 +5,7 @@ This does one thing: it reads MILL_B.clp and writes her textured model as
 jane.obj, jane.mtl and jane.png. It is not a general .clp or model extractor,
 and the offsets below only apply to her.
 
-Usage: python extract_jane.py path/to/MILL_B.clp [output_folder]
+Usage: python janeextract.py path/to/MILL_B.clp [output_folder]
 """
 import struct
 import sys
