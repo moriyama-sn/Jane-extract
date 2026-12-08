@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Add Jane's own skin weights and an inferred skeleton, saved as jane.glb.
 
-Usage: python rig_jane.py path/to/MILL_B.clp   (extract_jane.py must be alongside)
+Usage: python rig_jane.py path/to/MILL_B.clp   (janeextract.py must be alongside)
 """
 import io, json, struct, sys
 from collections import defaultdict
-from extract_jane import *
+from janeextract import *
 
 def main():
     with open(sys.argv[1], "rb") as f:
