@@ -1,7 +1,7 @@
-# Jane extractor: Fallout: Brotherhood of Steel (Xbox)
+# Raider matron file extractor for Fallout BoS
 
 Exports one model, Jane (the Raider Matron boss), as a textured OBJ,
-with an optional rigged GLB. It is not a general asset extractor.
+with an optional rigged GLB
 
 ## Requirements
 
